@@ -4,7 +4,7 @@ Podem ver o design do site no seguinte link:
 Para verem mais sobre o codeignitter ver o seguinte link:
 [CodeIgnitter](https://github.com/AAUE-GPI/torneio-reitor/wiki/CodeIgnitter)
 
-Podem ver aqui uns básicos de git na [wiki do git](https://github.com/AAUE-GPI/training/wiki/Git), e neste [tutorial](http://thewebstop.blogspot.com/2017/03/git-basic-commands.html)
+Podem ver aqui os básicos de git na [wiki do git](https://github.com/AAUE-GPI/training/wiki/Git), e neste [tutorial](http://thewebstop.blogspot.com/2017/03/git-basic-commands.html)
 
 Este vai ser um site simples e com poucas secções, meramente informativo. A font usada no site é a "Avenir". 
 O site irá ter: 
