@@ -6,7 +6,8 @@ Para verem mais sobre o codeignitter ver o seguinte link:
 
 Podem ver aqui uns básicos de git na [wiki do git](https://github.com/AAUE-GPI/training/wiki/Git), e neste [tutorial](http://thewebstop.blogspot.com/2017/03/git-basic-commands.html)
 
-Este vai ser um site simples e com poucas secções, meramente informativo. Irá ter: 
+Este vai ser um site simples e com poucas secções, meramente informativo. A font usada no site é a "Avenir". 
+O site irá ter: 
 
 * os 2 componentes que serão transversais a todas as paginas do site, o header e o footer.
 
