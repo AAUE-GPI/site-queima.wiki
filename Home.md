@@ -6,7 +6,8 @@ Para verem mais sobre o codeignitter ver o seguinte link:
 
 Podem ver aqui os básicos de git na [wiki do git](https://github.com/AAUE-GPI/training/wiki/Git), e neste [tutorial](http://thewebstop.blogspot.com/2017/03/git-basic-commands.html)
 
-Este vai ser um site simples e com poucas secções, meramente informativo. A font usada no site é a "Avenir". 
+Este vai ser um site simples e com poucas secções, meramente informativo. A font usada no site é a "Avenir" e os icones, logos e outros svgs que vão ser usados no site podem ser encontrados [aqui](https://drive.google.com/drive/folders/0BxZZnUa-6Wx9VUpDaXY0ODUwYWc?usp=sharing), basta descarregarem e usarem.
+ 
 O site irá ter: 
 
 * os 2 componentes que serão transversais a todas as paginas do site, o header e o footer.
@@ -26,7 +27,7 @@ O site irá ter:
 
   ![deepinscreenshot20170505142339](https://cloud.githubusercontent.com/assets/6710380/25748498/30d2caba-31a3-11e7-8831-62ca5e84acb5.png)
 
-* a página do cartaz que irá apenas conter o cartaz que será provavelmente um .svg.
+* a página do cartaz que irá apenas conter o cartaz que será um svg.
 
   ![deepinscreenshot20170505145926](https://cloud.githubusercontent.com/assets/6710380/25748577/723fa37e-31a3-11e7-90ee-cac3671855aa.png)
 
